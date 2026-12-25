@@ -1,7 +1,6 @@
 # 1.Lists - Lists are ordered collections of items that can be of any data type. They are mutable, meaning you can change their content without changing their identity. Lists are defined using square brackets [].
 
 # Example 1:
-
 # fav_programming_language=["Python","C","C++","Java","Kotlin"]
 # fav_programming_language.append("C#")
 # print(fav_programming_language)
